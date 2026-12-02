@@ -1,0 +1,42 @@
+{
+  "version": "0.1.2",
+  "author": "WYK",
+  "license": "MIT",
+  "synthetic_example": true,
+  "base_manifest_sha256": "35b93512ef5945e08a3894ab3e5fbc83b15fdd1d0883836db99becf10222bd74",
+  "changes": [
+    "README.md",
+    ".github/workflows/tests.yml"
+  ],
+  "sha256": {
+    ".github/workflows/tests.yml": "38a1f3e6a710a5fc493efc7a05dbfdac54a139de8da49acc68594bbaa9eeb2b3",
+    ".gitignore": "250db60ddf3cc1172d2cc27dde386cf427b58effc30add522a48b4ba8849de8f",
+    "analyze_counts.py": "c4c32122ea62b60f21c959a294b788f90975c9f63976045f08b9c588487f590f",
+    "audit_vcf_fields.py": "4282ebdfc4878666dd79fdc6c6224980ab31cc4abd0b9840ff9a5cd301acad2e",
+    "diagnostics.py": "488abadb3bada32fba1bb44ad3728ed237a3ca9e9a0b734cab7b9a457a53bbc0",
+    "example/chromosomes.npy": "551fceda1bcfb11693504fab47fd522b1098fbdfe905634ea3a4267bbc2f8acc",
+    "example/cohort.vcf": "d456e91947458d5b3f897fe82686814eb388bf2a08f30c122e35cbf09e9458f7",
+    "example/contigs.txt": "a09bb70d8b65b382a60c8e680c78e70c981ad712861beac477336c3828f4c219",
+    "example/counts.tsv": "3300fbadc06ab09685cfe39c87cef3b6aaafa63e6b47df570d6b0c10bfd5b710",
+    "example/discovery_strata.npy": "85d25e2942e4e156a25af4d518aa740a2d7a4ead74e953fe146d1a436fae2ffc",
+    "example/genotypes.npy": "331b781c7f473e564f20a4a4e5b1163ae15b6f472ea146e9cdcab7856736e4e4",
+    "example/quality_fields.vcf": "0715f7c713d6e71e2e2d766625cd6db072f6faf75b5b7c4c67502a89914e14fd",
+    "example/samples.tsv": "7565abbd08e9c6ca17c7f9f2ab1ed7969fb22613a90a38820a6159194143a4d1",
+    "example/target_indices.npy": "07915f64782ecef9cc48a278914f0e7c380e2a9ef447497c485d05899e08940d",
+    "legacy/diagnose.py": "44c8b6348b0680925789613734c3eaf277a56b9e3255f330b47b54d7e27afa28",
+    "legacy/diagnostic_plot.py": "f3493fb6fdfca664319b68fbbee0e30c126d089936be7bc115b4a0306c4b1f4d",
+    "legacy/quickqc.py": "94c1a8eb292fb3542d9ac852521a42ed96156faaacdac03f86a1f3ce3cd39446",
+    "legacy/source_sha256.json": "721b5ed9c5d0b14da8a059fc306eea99d1b797ef6697a4b173c2014113b9fdb2",
+    "LICENSE": "0ab41b7c6e22fb07f4be8de32aba06ad98c43e330a760a456409fe87cec815ac",
+    "make_example.py": "e3af3d505b8d1c95be3a8d617e810a6f513debfe4b8e625934a4510d35defb79",
+    "random_panels.py": "7a840c74d64901f590850a008d365ae0ee71eea8e4f5f49efb043395522496a4",
+    "README.md": "bb7d4d98937aa3e68455257d7bac1bb47af5d3822aa46a1866f8b3e6b36b3743",
+    "requirements.txt": "918080dd0563866316e2e00c785771a10801b86a8f388a191541e8de22e0e419",
+    "requirements_py310.txt": "c04a54839feeb1e4f89b5a77cb0579fd4d10c642f1a91886702152678d18d1f5",
+    "retention_model.py": "d7183bfa694d8437cc66bf15dc72794c22c618cff733fc072769921f03115491",
+    "scan_vcf.py": "3ee0e5584d0f2ccee462abc0d6b08ee72926f66ae030e46448dc434c38a7d9f5",
+    "selftest.py": "753f8fc949f3653c5912286b2f78ca20b7e00b8aa64794773d163664d54b4448",
+    "test_field_audit.py": "2d73afb97c926e64b048ba365f7406d3403263823b3977364a4bf7559c377c42",
+    "verify_methods.py": "78e9b5f05006f25c11e8c4f6463a69eea6bec09c47774b6e6271d8fcbf54538f"
+  }
+}

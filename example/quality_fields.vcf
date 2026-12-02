@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Synthetic reported genotype">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Synthetic reported depth">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Synthetic genotype quality">
+##FORMAT=<ID=RGQ,Number=1,Type=Integer,Description="Synthetic reference confidence; audit separately">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="Synthetic likelihood entries; do not replace GQ">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	S01	S02	S03	S04	S05	S06
+chr1	100	.	A	C	.	PASS	.	GT:DP:GQ:RGQ:PL	0/0:12:.:99:0,45,120	0/1:12:40:.:50,0,55	1/1:12:0:.:99,30,0	./.:.:.:.:.	0/.:5:10:.:.	0:7:18:.:0,20
+chr2	200	.	G	T	.	PASS	.	GT:DP:GQ:RGQ:PL	0|0:10:20:80:0,50,150	1/0:10:23:.:60,0,60	1/1:10:30:.:80,30,0	0/0:9:NaN:50:0,30,60	0/1:bad:35:.:.	2/2:10:30:.:.
+chr2	300	.	G	A	.	LowQual	.	GT:DP:GQ	0/0:5:10	0/1:5:30	1/1:5:10	./.:.:.	0/0:5:10	0/1:5:30
