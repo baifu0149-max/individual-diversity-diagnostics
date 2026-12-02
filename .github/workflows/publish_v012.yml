@@ -1,0 +1,25 @@
+name: Publish v0.1.2
+on:
+  push:
+    branches: ['codex/publish-v012']
+    paths: ['.github/workflows/publish_v012.yml']
+permissions:
+  contents: write
+concurrency: publish-v0.1.2
+jobs:
+  publish:
+    if: github.repository == 'baifu0149-max/individual-diversity-diagnostics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish the approved archive
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' '8170607a11c7f2b1aab8a0548e96726d3fa09f91058d8bdfd2f1ead6ab682fe2' '.release/individual-diversity-diagnostics-0.1.2.zip' | sha256sum --check
+          gh release create v0.1.2 '.release/individual-diversity-diagnostics-0.1.2.zip' --repo 'baifu0149-max/individual-diversity-diagnostics' --target '2bf9548691746ecc000f702fd210fac6f92ba80a' --title 'Individual Diversity Diagnostics v0.1.2' --notes-file '.release/notes-v0.1.2.md' --latest
